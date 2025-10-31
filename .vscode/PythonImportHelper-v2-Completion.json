@@ -1,0 +1,627 @@
+[
+    {
+        "label": "runpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "runpy",
+        "description": "runpy",
+        "detail": "runpy",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "FlaskForm",
+        "importPath": "flask_wtf",
+        "description": "flask_wtf",
+        "isExtraImport": true,
+        "detail": "flask_wtf",
+        "documentation": {}
+    },
+    {
+        "label": "StringField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "PasswordField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "SubmitField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "IntegerField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "FileField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "SelectField",
+        "importPath": "wtforms",
+        "description": "wtforms",
+        "isExtraImport": true,
+        "detail": "wtforms",
+        "documentation": {}
+    },
+    {
+        "label": "DataRequired",
+        "importPath": "wtforms.validators",
+        "description": "wtforms.validators",
+        "isExtraImport": true,
+        "detail": "wtforms.validators",
+        "documentation": {}
+    },
+    {
+        "label": "Email",
+        "importPath": "wtforms.validators",
+        "description": "wtforms.validators",
+        "isExtraImport": true,
+        "detail": "wtforms.validators",
+        "documentation": {}
+    },
+    {
+        "label": "EqualTo",
+        "importPath": "wtforms.validators",
+        "description": "wtforms.validators",
+        "isExtraImport": true,
+        "detail": "wtforms.validators",
+        "documentation": {}
+    },
+    {
+        "label": "Length",
+        "importPath": "wtforms.validators",
+        "description": "wtforms.validators",
+        "isExtraImport": true,
+        "detail": "wtforms.validators",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "wtforms.validators",
+        "description": "wtforms.validators",
+        "isExtraImport": true,
+        "detail": "wtforms.validators",
+        "documentation": {}
+    },
+    {
+        "label": "Usuario",
+        "importPath": "bibliotech.models",
+        "description": "bibliotech.models",
+        "isExtraImport": true,
+        "detail": "bibliotech.models",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "bibliotech.models",
+        "description": "bibliotech.models",
+        "isExtraImport": true,
+        "detail": "bibliotech.models",
+        "documentation": {}
+    },
+    {
+        "label": "Categoria",
+        "importPath": "bibliotech.models",
+        "description": "bibliotech.models",
+        "isExtraImport": true,
+        "detail": "bibliotech.models",
+        "documentation": {}
+    },
+    {
+        "label": "FileField",
+        "importPath": "flask_wtf.file",
+        "description": "flask_wtf.file",
+        "isExtraImport": true,
+        "detail": "flask_wtf.file",
+        "documentation": {}
+    },
+    {
+        "label": "FileAllowed",
+        "importPath": "flask_wtf.file",
+        "description": "flask_wtf.file",
+        "isExtraImport": true,
+        "detail": "flask_wtf.file",
+        "documentation": {}
+    },
+    {
+        "label": "UserMixin",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "login_user",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "login_required",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "logout_user",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "current_user",
+        "importPath": "flask_login",
+        "description": "flask_login",
+        "isExtraImport": true,
+        "detail": "flask_login",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "importPath": "bibliotech",
+        "description": "bibliotech",
+        "isExtraImport": true,
+        "detail": "bibliotech",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "importPath": "bibliotech",
+        "description": "bibliotech",
+        "isExtraImport": true,
+        "detail": "bibliotech",
+        "documentation": {}
+    },
+    {
+        "label": "bcrypt",
+        "importPath": "bibliotech",
+        "description": "bibliotech",
+        "isExtraImport": true,
+        "detail": "bibliotech",
+        "documentation": {}
+    },
+    {
+        "label": "login_manager",
+        "importPath": "bibliotech",
+        "description": "bibliotech",
+        "isExtraImport": true,
+        "detail": "bibliotech",
+        "documentation": {}
+    },
+    {
+        "label": "create_app",
+        "importPath": "bibliotech",
+        "description": "bibliotech",
+        "isExtraImport": true,
+        "detail": "bibliotech",
+        "documentation": {}
+    },
+    {
+        "label": "db",
+        "importPath": "bibliotech",
+        "description": "bibliotech",
+        "isExtraImport": true,
+        "detail": "bibliotech",
+        "documentation": {}
+    },
+    {
+        "label": "create_app",
+        "importPath": "bibliotech",
+        "description": "bibliotech",
+        "isExtraImport": true,
+        "detail": "bibliotech",
+        "documentation": {}
+    },
+    {
+        "label": "Blueprint",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "render_template",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "redirect",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "url_for",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "flash",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "send_from_directory",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "current_app",
+        "importPath": "flask",
+        "description": "flask",
+        "isExtraImport": true,
+        "detail": "flask",
+        "documentation": {}
+    },
+    {
+        "label": "secure_filename",
+        "importPath": "werkzeug.utils",
+        "description": "werkzeug.utils",
+        "isExtraImport": true,
+        "detail": "werkzeug.utils",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "bibliotech.forms",
+        "description": "bibliotech.forms",
+        "isExtraImport": true,
+        "detail": "bibliotech.forms",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len('Scripts') - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "base = bin_dir[: -len('Scripts') - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": ".venv.Scripts.activate_this",
+        "description": ".venv.Scripts.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": ".venv.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "Config",
+        "kind": 6,
+        "importPath": "bibliotech.config",
+        "description": "bibliotech.config",
+        "peekOfCode": "class Config:\n    SECRET_KEY = \"e85c8ede78483f3659f96991f107c440\"\n    SQLALCHEMY_DATABASE_URI = \"sqlite:///{}\".format(os.path.join(os.path.abspath(\"instance\"), \"biblioteca.db\"))\n    SQLALCHEMY_TRACK_MODIFICATIONS = False\n    UPLOAD_FOLDER = os.path.join(os.path.abspath(\"bibliotech/static\"), \"uploads\")\n    PERFIL_FOLDER = os.path.join(os.path.abspath(\"bibliotech/static/uploads\"), \"perfil\" )\n    PDF_FOLDER = os.path.join(os.path.abspath(\"bibliotech/static/uploads\"), \"livros\" )\n    MAX_CONTENT_LENGTH = 16 * 1024 * 1024  # 16 MB",
+        "detail": "bibliotech.config",
+        "documentation": {}
+    },
+    {
+        "label": "FormCriarConta",
+        "kind": 6,
+        "importPath": "bibliotech.forms",
+        "description": "bibliotech.forms",
+        "peekOfCode": "class FormCriarConta(FlaskForm):\n    username = StringField(\"Username\", validators=[DataRequired()])\n    email = StringField(\"Email\", validators=[DataRequired(), Email()])\n    senha = PasswordField(\"Senha\", validators=[DataRequired(), Length(6, 20)])\n    confirmacao_senha = PasswordField(\"Confirmar senha\", validators=[DataRequired(), EqualTo(\"senha\")])\n    # Campo de upload de foto de perfil\n    foto_perfil = FileField(\"Foto de Perfil\",\n                            validators=[FileAllowed(['jpg', 'png', 'jpeg'], 'Apenas imagens são permitidas!')])\n    botao_confirmacao = SubmitField(\"Criar conta\")\n    def validate_email(self, email):",
+        "detail": "bibliotech.forms",
+        "documentation": {}
+    },
+    {
+        "label": "FormLogin",
+        "kind": 6,
+        "importPath": "bibliotech.forms",
+        "description": "bibliotech.forms",
+        "peekOfCode": "class FormLogin(FlaskForm):\n    email = StringField(\"Email\", validators=[DataRequired(), Email()])\n    senha = PasswordField(\"Senha\", validators=[DataRequired()])\n    botao_confirmacao = SubmitField(\"Fazer Login\")\n    def validate_email(self, email):\n        usuario = Usuario.query.filter_by(email=email.data).first()\n        if not usuario:\n            raise ValidationError(\"Email não encontrado!\")\nclass FormLivro(FlaskForm):\n    titulo = StringField(\"Título\", validators=[DataRequired()])",
+        "detail": "bibliotech.forms",
+        "documentation": {}
+    },
+    {
+        "label": "FormLivro",
+        "kind": 6,
+        "importPath": "bibliotech.forms",
+        "description": "bibliotech.forms",
+        "peekOfCode": "class FormLivro(FlaskForm):\n    titulo = StringField(\"Título\", validators=[DataRequired()])\n    ano = IntegerField(\"Ano\", validators=[DataRequired()])\n    capa = FileField(\"Capa\", validators=[DataRequired()])\n    pdf = FileField(\"PDF\", validators=[DataRequired()])\n    categoria = SelectField(\"Categoria\", coerce=int, validators=[DataRequired()])\n    botao_confirmacao = SubmitField(\"Cadastrar Livro\")",
+        "detail": "bibliotech.forms",
+        "documentation": {}
+    },
+    {
+        "label": "Usuario",
+        "kind": 6,
+        "importPath": "bibliotech.models",
+        "description": "bibliotech.models",
+        "peekOfCode": "class Usuario(UserMixin, db.Model):\n    id = db.Column(db.Integer, primary_key=True)\n    username = db.Column(db.String(150), nullable=False)\n    email = db.Column(db.String(150), unique=True, nullable=False)\n    senha = db.Column(db.String(200), nullable=False)\n    foto_perfil = db.Column(db.String(100), nullable=True)  # Novo campo para foto de perfil\n    # Livros postados pelo usuário\n    livros = db.relationship(\"Livro\", backref=\"usuario\", lazy=True)\n    # Livros que o usuário já viu\n    livros_vistos = db.relationship(",
+        "detail": "bibliotech.models",
+        "documentation": {}
+    },
+    {
+        "label": "Categoria",
+        "kind": 6,
+        "importPath": "bibliotech.models",
+        "description": "bibliotech.models",
+        "peekOfCode": "class Categoria(db.Model):\n    id = db.Column(db.Integer, primary_key=True)\n    nome = db.Column(db.String(50), nullable=False, unique=True)\n    livros = db.relationship(\"Livro\", backref=\"categoria\", lazy=True)\nclass Livro(db.Model):\n    id = db.Column(db.Integer, primary_key=True)\n    titulo = db.Column(db.String(150), nullable=False)\n    ano = db.Column(db.Integer)\n    capa = db.Column(db.String(100))\n    pdf = db.Column(db.String(100))",
+        "detail": "bibliotech.models",
+        "documentation": {}
+    },
+    {
+        "label": "Livro",
+        "kind": 6,
+        "importPath": "bibliotech.models",
+        "description": "bibliotech.models",
+        "peekOfCode": "class Livro(db.Model):\n    id = db.Column(db.Integer, primary_key=True)\n    titulo = db.Column(db.String(150), nullable=False)\n    ano = db.Column(db.Integer)\n    capa = db.Column(db.String(100))\n    pdf = db.Column(db.String(100))\n    data_criacao = db.Column(db.DateTime, default=datetime.utcnow)\n    visualizacoes = db.Column(db.Integer, default=0)\n    usuario_id = db.Column(db.Integer, db.ForeignKey(\"usuario.id\"), nullable=False)\n    categoria_id = db.Column(db.Integer, db.ForeignKey(\"categoria.id\"), nullable=False)",
+        "detail": "bibliotech.models",
+        "documentation": {}
+    },
+    {
+        "label": "usuario_livro_visto",
+        "kind": 5,
+        "importPath": "bibliotech.models",
+        "description": "bibliotech.models",
+        "peekOfCode": "usuario_livro_visto = db.Table('usuario_livro_visto',\n    db.Column('usuario_id', db.Integer, db.ForeignKey('usuario.id')),\n    db.Column('livro_id', db.Integer, db.ForeignKey('livro.id'))\n)",
+        "detail": "bibliotech.models",
+        "documentation": {}
+    },
+    {
+        "label": "load_user",
+        "kind": 2,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "def load_user(user_id):\n    return Usuario.query.get(int(user_id))\n# PÁGINA INICIAL\n@routes_bp.route('/')\ndef index():\n    recentes = Livro.query.order_by(Livro.data_criacao.desc()).all()\n    mais_vistos = Livro.query.order_by(Livro.visualizacoes.desc()).all()\n    return render_template(\"index.html\", recentes=recentes, mais_vistos=mais_vistos)\n# CADASTRO DE USUÁRIO\n@routes_bp.route(\"/cadastro\", methods=[\"GET\",\"POST\"])",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "index",
+        "kind": 2,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "def index():\n    recentes = Livro.query.order_by(Livro.data_criacao.desc()).all()\n    mais_vistos = Livro.query.order_by(Livro.visualizacoes.desc()).all()\n    return render_template(\"index.html\", recentes=recentes, mais_vistos=mais_vistos)\n# CADASTRO DE USUÁRIO\n@routes_bp.route(\"/cadastro\", methods=[\"GET\",\"POST\"])\ndef cadastro():\n    form = FormCriarConta()\n    if form.validate_on_submit():\n        senha_hash = bcrypt.generate_password_hash(form.senha.data).decode(\"utf-8\")",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "cadastro",
+        "kind": 2,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "def cadastro():\n    form = FormCriarConta()\n    if form.validate_on_submit():\n        senha_hash = bcrypt.generate_password_hash(form.senha.data).decode(\"utf-8\")\n        usuario = Usuario(username=form.username.data, email=form.email.data, senha=senha_hash)\n        db.session.add(usuario)\n        db.session.commit()\n        flash(\"Conta criada com sucesso! Faça login.\", \"success\")\n        return redirect(url_for(\"routes.login\"))\n    return render_template(\"cadastro_usuario.html\", form=form)",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "login",
+        "kind": 2,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "def login():\n    form = FormLogin()\n    if form.validate_on_submit():\n        usuario = Usuario.query.filter_by(email=form.email.data).first()\n        if usuario and bcrypt.check_password_hash(usuario.senha, form.senha.data):\n            login_user(usuario)\n            flash(\"Login realizado com sucesso!\", \"success\")\n            return redirect(url_for(\"routes.index\"))\n        else:\n            flash(\"Email ou senha incorretos.\", \"danger\")",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "logout",
+        "kind": 2,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "def logout():\n    logout_user()\n    flash(\"Você saiu da conta.\", \"info\")\n    return redirect(url_for(\"routes.index\"))\n# CADASTRO DE LIVRO\n@routes_bp.route(\"/cadastrar_livro\", methods=[\"GET\", \"POST\"])\n@login_required\ndef cadastrar_livro():\n    form = FormLivro()\n    form.categoria.choices = [(c.id, c.nome) for c in Categoria.query.all()]",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "cadastrar_livro",
+        "kind": 2,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "def cadastrar_livro():\n    form = FormLivro()\n    form.categoria.choices = [(c.id, c.nome) for c in Categoria.query.all()]\n    if form.validate_on_submit():\n        # Caminho para salvar os arquivos dentro de static/uploads\n        upload_path = os.path.join(current_app.root_path, \"static\", \"uploads\")\n        os.makedirs(upload_path, exist_ok=True)\n        # Arquivos com nomes seguros\n        capa_filename = secure_filename(form.capa.data.filename)\n        pdf_filename = secure_filename(form.pdf.data.filename)",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "ler_livro",
+        "kind": 2,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "def ler_livro(livro_id):\n    livro = Livro.query.get_or_404(livro_id)\n    livro.visualizacoes += 1\n    db.session.commit()\n    return render_template(\"ler_livro.html\", livro=livro)\n# BAIXAR LIVRO\n@routes_bp.route(\"/baixar/<filename>\")\ndef baixar_livro(filename):\n    upload_path = os.path.join(current_app.root_path, \"static\", \"uploads\")\n    return send_from_directory(upload_path, filename, as_attachment=True)",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "baixar_livro",
+        "kind": 2,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "def baixar_livro(filename):\n    upload_path = os.path.join(current_app.root_path, \"static\", \"uploads\")\n    return send_from_directory(upload_path, filename, as_attachment=True)\n# PAGINA DE PERFIL\n@routes_bp.route('/perfil/<int:usuario_id>')\ndef perfil(usuario_id):\n    usuario = Usuario.query.get_or_404(usuario_id)\n    # Livros postados pelo usuário\n    livros_postados = usuario.livros\n    # Livros vistos pelo usuário",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "perfil",
+        "kind": 2,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "def perfil(usuario_id):\n    usuario = Usuario.query.get_or_404(usuario_id)\n    # Livros postados pelo usuário\n    livros_postados = usuario.livros\n    # Livros vistos pelo usuário\n    livros_vistos = usuario.livros_vistos.all()\n    return render_template(\n        'perfil.html',\n        usuario=usuario,\n        livros_postados=livros_postados,",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "routes_bp",
+        "kind": 5,
+        "importPath": "bibliotech.routes",
+        "description": "bibliotech.routes",
+        "peekOfCode": "routes_bp = Blueprint('routes', __name__)\n# Configuração do login manager\n@login_manager.user_loader\ndef load_user(user_id):\n    return Usuario.query.get(int(user_id))\n# PÁGINA INICIAL\n@routes_bp.route('/')\ndef index():\n    recentes = Livro.query.order_by(Livro.data_criacao.desc()).all()\n    mais_vistos = Livro.query.order_by(Livro.visualizacoes.desc()).all()",
+        "detail": "bibliotech.routes",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "criar_banco",
+        "description": "criar_banco",
+        "peekOfCode": "app = create_app()\nwith app.app_context():\n    db.create_all()  # cria todas as tabelas\n    # cria categorias padrão\n    categorias = [\"Ficção\", \"Romance\", \"Tecnologia\", \"História\", \"Ciência\"]\n    for nome in categorias:\n        if not Categoria.query.filter_by(nome=nome).first():\n            db.session.add(Categoria(nome=nome))\n    db.session.commit()\n    print(\"Banco de dados criado com sucesso na pasta instance!\")",
+        "detail": "criar_banco",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "app = create_app()\nif __name__ == \"__main__\":\n    app.run(debug=True)",
+        "detail": "main",
+        "documentation": {}
+    }
+]

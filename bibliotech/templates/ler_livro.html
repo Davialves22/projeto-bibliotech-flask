@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    <!-- Cabeçalho do livro -->
+    <div class="d-flex justify-content-between align-items-center mb-4 p-3 bg-light rounded shadow-sm">
+        <div>
+            <h2 class="mb-1">{{ livro.titulo }}</h2>
+            <p class="text-muted mb-0">Ano: {{ livro.ano }} | Categoria: {{ livro.categoria.nome }}</p>
+        </div>
+        <a href="{{ url_for('routes.baixar_livro', filename=livro.pdf) }}" class="btn btn-primary btn-lg">Baixar PDF</a>
+    </div>
+
+    <!-- Barra de ferramentas -->
+    <div class="d-flex justify-content-center align-items-center mb-4 gap-3">
+        <button class="btn btn-secondary" onclick="prevPage()">Anterior</button>
+        <span>Página <span id="page_num">1</span> / <span id="page_count">?</span></span>
+        <button class="btn btn-secondary" onclick="nextPage()">Próxima</button>
+        <button class="btn btn-secondary" onclick="zoomIn()">Zoom +</button>
+        <button class="btn btn-secondary" onclick="zoomOut()">Zoom -</button>
+    </div>
+
+    <!-- Visualizador PDF -->
+    <div id="pdf-viewer" class="border rounded shadow-sm p-3" style="overflow: auto; background-color: #f8f9fa;">
+        <canvas id="pdf-canvas" class="d-block mx-auto" style="margin-bottom: 20px;"></canvas>
+    </div>
+</div>
+
+<!-- PDF.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.6.172/pdf.min.js"></script>
+<script>
+const url = "{{ url_for('static', filename='uploads/' ~ livro.pdf) }}";
+
+const pdfjsLib = window['pdfjs-dist/build/pdf'];
+pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.6.172/pdf.worker.min.js';
+
+let pdfDoc = null;
+let pageNum = 1;
+let scale = 1.5;
+const canvas = document.getElementById('pdf-canvas');
+const ctx = canvas.getContext('2d');
+
+function renderPage(num) {
+    pdfDoc.getPage(num).then(page => {
+        const viewport = page.getViewport({ scale: scale });
+        canvas.height = viewport.height;
+        canvas.width = viewport.width;
+        page.render({ canvasContext: ctx, viewport: viewport });
+        document.getElementById('page_num').textContent = num;
+    });
+}
+
+function prevPage() {
+    if(pageNum <= 1) return;
+    pageNum--;
+    renderPage(pageNum);
+}
+
+function nextPage() {
+    if(pageNum >= pdfDoc.numPages) return;
+    pageNum++;
+    renderPage(pageNum);
+}
+
+function zoomIn() {
+    scale += 0.2;
+    renderPage(pageNum);
+}
+
+function zoomOut() {
+    if(scale <= 0.5) return;
+    scale -= 0.2;
+    renderPage(pageNum);
+}
+
+// Carregar PDF
+pdfjsLib.getDocument(url).promise.then(pdf => {
+    pdfDoc = pdf;
+    document.getElementById('page_count').textContent = pdfDoc.numPages;
+    renderPage(pageNum);
+});
+</script>
+{% endblock %}

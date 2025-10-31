@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+
+    <!-- Perfil do usuário -->
+    <div class="row mb-5 align-items-center">
+        <div class="col-md-4 text-center">
+            <img src="{{ url_for('static', filename='uploads/perfil/default-user.png') }}"
+                 class="rounded-circle mb-3 shadow-sm" width="150" alt="Foto do usuário">
+            <h3 class="fw-bold">{{ usuario.username }}</h3>
+            <p class="text-muted">{{ usuario.email }}</p>
+        </div>
+
+        <!-- Livros do usuário -->
+        <div class="col-md-8">
+            <!-- Livros Postados -->
+            <h4 class="mb-3">📚 Livros Postados</h4>
+            {% if livros_postados %}
+            <div class="d-flex flex-wrap gap-4">
+                {% for livro in livros_postados %}
+                <div class="card shadow-sm hover-shadow" style="width: 12rem; transition: transform 0.2s;">
+                    <img src="{{ url_for('static', filename='uploads/' ~ (livro.capa if livro.capa else 'default.png')) }}"
+                         class="card-img-top" alt="{{ livro.titulo }}">
+                    <div class="card-body">
+                        <h6 class="card-title text-truncate" title="{{ livro.titulo }}">{{ livro.titulo }}</h6>
+                        <p class="card-text text-muted mb-2">Ano: {{ livro.ano }}</p>
+                        <a href="{{ url_for('routes.ler_livro', livro_id=livro.id) }}" class="btn btn-primary btn-sm w-100 mb-1">Ler</a>
+                        <a href="{{ url_for('routes.baixar_livro', filename=livro.pdf) }}" class="btn btn-outline-secondary btn-sm w-100">Baixar</a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <p class="text-muted">Nenhum livro postado ainda.</p>
+            {% endif %}
+
+            <!-- Livros Vistos -->
+            <h4 class="mt-5 mb-3">👀 Livros Vistos</h4>
+            {% if livros_vistos %}
+            <div class="d-flex flex-wrap gap-4">
+                {% for livro in livros_vistos %}
+                <div class="card shadow-sm hover-shadow" style="width: 12rem; transition: transform 0.2s;">
+                    <img src="{{ url_for('static', filename='uploads/' ~ (livro.capa if livro.capa else 'default.png')) }}"
+                         class="card-img-top" alt="{{ livro.titulo }}">
+                    <div class="card-body">
+                        <h6 class="card-title text-truncate" title="{{ livro.titulo }}">{{ livro.titulo }}</h6>
+                        <p class="card-text text-muted mb-2">Ano: {{ livro.ano }}</p>
+                        <a href="{{ url_for('routes.ler_livro', livro_id=livro.id) }}" class="btn btn-primary btn-sm w-100">Ler</a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <p class="text-muted">Nenhum livro visto ainda.</p>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+<!-- CSS extra para hover effects -->
+<style>
+.hover-shadow:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2) !important;
+}
+.card-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+</style>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Todos os Livros</h2>
+<div class="row">
+    {% for livro in livros %}
+    <div class="col-md-3 mb-4">
+        <div class="card h-100">
+            {% if livro.capa %}
+            <img src="{{ url_for('static', filename='uploads/' ~ livro.capa) }}" class="card-img-top" alt="{{ livro.titulo }}">
+            {% else %}
+            <img src="{{ url_for('static', filename='uploads/default.png') }}" class="card-img-top" alt="Sem capa">
+            {% endif %}
+            <div class="card-body">
+                <h5 class="card-title">{{ livro.titulo }}</h5>
+                <p class="card-text">Ano: {{ livro.ano }}<br>Categoria: {{ livro.categoria.nome }}</p>
+                <a href="{{ url_for('ler_livro', livro_id=livro.id) }}" class="btn btn-primary btn-sm">Ler Online</a>
+                <a href="{{ url_for('baixar_livro', filename=livro.pdf) }}" class="btn btn-secondary btn-sm">Baixar</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
